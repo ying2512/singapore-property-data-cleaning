@@ -40,8 +40,8 @@ The raw data was provided by Singapore Polytechnic for coursework and is not inc
 
 The cleaned dataset was used to build Tableau dashboards on pricing drivers, accessibility and value for money.
 
-![Dashboard 1](dashboard1.png)
-![Dashboard 2](dashboard2.png)
+![Dashboard 1](dashboard1.jpg)
+![Dashboard 2](dashboard2.jpg)
 
 ## How to run
 
